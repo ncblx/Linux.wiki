@@ -1,12 +1,12 @@
 1. Скачиваем CentOS7 https://www.centos.org/download/
 
-2. скачиваем **http://kannel.org/download/1.5.0/gateway-1.5.0.tar.gz** 
+2. скачиваем **http://kannel.org/download/1.5.0/gateway-1.5.0.tar.gz**
 **wget  http://kannel.org/download/1.5.0/gateway-1.5.0.tar.gz**
 
-3. распаковывем архивtar -xzvf gateway-1.5.0.tar.gz
+3. распаковывем архивtar **-xzvf gateway-1.5.0.tar.gz**
 
 4. устанавливаем библиотеки для компиляции и сборки 
-yum groupinstall "Development tools" 
+**yum groupinstall "Development tools"** 
 или 
 yum install -y bison byacc cscope ctags cvs diffstat doxygen flex gcc gcc-c++ gcc-gfortran gettext git indent intltool libtool patch patchutils rcs redhat-rpm-config rpm-build subversion swig systemtap 
 
