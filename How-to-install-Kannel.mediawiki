@@ -38,4 +38,8 @@ https://support.eapps.com/index.php?/Knowledgebase/Article/View/438/55/user-guid
 9. запускаем
 *kannel service kannel start
 
-10. проверяем http://yourip:13003/cgi-bin/sendsms?user=username&pass=pa$$w0rd&charset=UTF-8&coding=2&to=yourphone65789031&text=text
+10. проверяем 
+*http://<IP>:13003/cgi-bin/sendsms?/cgi-bin/sendsms?username=<user>&pass=<pass>&to=<MSISDN>&text=<text>
+
+
+*http://<IP>:13000/status?password=<pass>
