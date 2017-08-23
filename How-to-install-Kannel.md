@@ -1,7 +1,7 @@
 1. Скачиваем CentOS7 https://www.centos.org/download/
 
-2. скачиваем http://kannel.org/download/1.5.0/gateway-1.5.0.tar.gz 
-wget  http://kannel.org/download/1.5.0/gateway-1.5.0.tar.gz
+2. скачиваем **http://kannel.org/download/1.5.0/gateway-1.5.0.tar.gz** 
+**wget  http://kannel.org/download/1.5.0/gateway-1.5.0.tar.gz**
 
 3. распаковывем архивtar -xzvf gateway-1.5.0.tar.gz
 
